@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/S15Kbip1kQ2GJ48Gc">
+  <a href="https://share.google/I9SlQbjnVBJyRLX27">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
@@ -202,7 +202,7 @@ Start the pack. First launch takes longer as mods are decompressed.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/S15Kbip1kQ2GJ48Gc">
+  <a href="https://share.google/I9SlQbjnVBJyRLX27">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
@@ -322,7 +322,7 @@ When new ATM versions release.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/S15Kbip1kQ2GJ48Gc">
+  <a href="https://share.google/I9SlQbjnVBJyRLX27">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
